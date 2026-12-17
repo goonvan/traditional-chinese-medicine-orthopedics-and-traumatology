@@ -21,7 +21,7 @@ const pdfIcon='<svg class="pdf-icon" viewBox="0 0 24 30" aria-hidden="true"><pat
 let nodes=[],selected=null,page=1,pageSize=10,zoom=1,sortDir=0,keyword='',journal='',allOpen=true;
 const byLevelLabel=new Map(),links=new Map(),paths=new Map();
 for(const d of docs){
- d.html=d.pdf?'fulltext/'+d.id+'.html':null;if(d.html)d.html+='?rev=clean-tables-3';
+ d.html=d.pdf?'fulltext/'+d.id+'.html':null;if(d.html)d.html+='?rev=structure-4';
  let path=[];
  for(const [level,key] of ['一级分类','二级分类','三级分类','四级分类'].entries()){
   const label=(d.fields[key]||'').trim();
